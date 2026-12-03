@@ -1,41 +1,29 @@
-# paresearchcenter
+# Physical Activity Research Center
 
-Static site for [Physical Activity Research Center](https://ncsu-cga-sc.github.io/paresearchcenter/), published on GitHub Pages.
+This repository holds the **static** Physical Activity Research Center website, built for **GitHub Pages** from the `docs/` folder on `main`.
 
-## Branches
+This project prepares the public site content on GitHub Pages ahead of a planned move from the current hosted environment. The **paresearchcenter.org** domain is intended to use this deployment when that transition happens—this repo is the basis for that site, not a separate mirror of it.
 
-| Branch | Purpose |
-|--------|---------|
-| **`main`** | GitHub Pages — **`docs/`** and **`README.md`** only |
-| **`refactor/cleaningup-code`** | Development — `site/`, `src/`, `scripts/`, `dist/` |
+**Prepared:** August 2026
 
-## Quick start
+## Static site notice
 
-On **`refactor/cleaningup-code`**:
+This deployment is **read-only HTML**, not WordPress. Pages, images, and downloads from the export are kept so visitors can still browse the site after migration. Features that depended on WordPress or the previous host **are not available**:
 
-```powershell
-pip install -r requirements.txt
-python scripts/publish_to_main.py --build-only
-```
+- **News and blog updates** — no new posts after export; existing articles remain as published.
+- **User registration and login** — accounts, admin login, and the dashboard are removed.
+- **Content management** — no admin interface to create or edit pages, posts, or media.
+- **RSS and comment feeds** — feed endpoints from the WordPress era are not maintained.
+- **Interactive / server-side features** — forms, plugins, and backend services that required WordPress or hosting infrastructure no longer run.
 
-Preview (matches GitHub Pages URLs):
+Layout and links are preserved where possible so the site stays usable as the public face of PARC on GitHub Pages.
 
-```powershell
-python scripts/preview_server.py
-```
+## Search
 
-Open http://localhost:8000/paresearchcenter/
+Search uses a **client-side index** built from the static HTML pages. It replaces WordPress search in a simplified form and **results may differ** from what the WordPress site showed in ranking, wording, and which pages appear. Results are shown on the `/search/` page.
 
-Do **not** use `cd dist && python -m http.server` — HTML assets use the `/paresearchcenter/` prefix and will 404 without the preview script.
+## Development
 
-## Publish to GitHub Pages
+Site updates are built on branch **`refactor/cleaningup-code`** (source export, build scripts, and maintenance tools). That branch publishes static files into **`docs/`** on **`main`**.
 
-```powershell
-python scripts/publish_to_main.py -m "Update site" --push
-```
-
-This runs **build → light cleanup → search assets → copy to `docs/` on `main`**.
-
-Light cleanup removes unused WordPress plugin folders, GoDaddy `mu-plugins`, and MonsterInsights tracking snippets. It does **not** delete uploads or trim `wp-includes/`.
-
-See [MAINTENANCE.md](MAINTENANCE.md) for GitHub Pages settings and yearly copyright updates.
+Build steps: render HTML from templates, remove unused plugins and MonsterInsights tracking, install client-side search, then copy **`dist/`** → **`docs/`**.
