@@ -725,14 +725,14 @@ div.crb-announcement table div {
 
 div.crb-announcement.crb-cerber-logo-small td#crb-ann-logo {
     width: 150px;
-    background: #fff url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/crb-logo-vn.png") no-repeat;
+    background: #fff url("/wp-content/plugins/wp-cerber/assets/crb-logo-vn.png") no-repeat;
     background-size: 100%;
     /*background-position: 0 -20px;*/
 }
 
 div.crb-announcement.crb-cerber-logo-big td#crb-ann-logo{
     width: 220px;
-    background: #fff url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/crb-logo-vn.png") no-repeat;
+    background: #fff url("/wp-content/plugins/wp-cerber/assets/crb-logo-vn.png") no-repeat;
     background-size: 100%;
     background-position: 0 -20px;
 }
@@ -2194,7 +2194,7 @@ div.mfp-wrap.crb-popup-dialog-wrap {
 
 #cerber_quick .inside {
     padding: 0;
-    background-image: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/bgwidget.png");
+    background-image: url("/wp-content/plugins/wp-cerber/assets/bgwidget.png");
     background-repeat: no-repeat;
     background-position: right top;
     background-size: 15%;
@@ -2549,47 +2549,47 @@ div#crb-whois-data:hover {
     font-family: 'Roboto';
     font-style: normal;
     font-weight: 300;
-    src: url(/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Light.woff2) format('woff2');
+    src: url(/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Light.woff2) format('woff2');
 }
 @font-face {
     font-family: 'Roboto';
     font-style: normal;
     font-weight: 400;
-    src: local('Roboto'), local('Roboto-Regular'), url(/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Regular.woff2) format('woff2');
+    src: local('Roboto'), local('Roboto-Regular'), url(/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Regular.woff2) format('woff2');
 }
 @font-face {
     font-family: 'Roboto';
     font-style: normal;
     font-weight: 500 600;
-    src: local('Roboto Medium'), local('Roboto-Medium'), url(/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Medium.woff2) format('woff2');
+    src: local('Roboto Medium'), local('Roboto-Medium'), url(/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Medium.woff2) format('woff2');
 }
 @font-face {
     font-family: 'Roboto';
     font-style: normal;
     font-weight: 700;
-    src: local('Roboto Bold'), local('Roboto-Bold'), url(/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Bold.woff2) format('woff2');
+    src: local('Roboto Bold'), local('Roboto-Bold'), url(/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Bold.woff2) format('woff2');
 }
 
 @font-face {
     font-family: 'Roboto Mono';
     font-style: normal;
     font-weight: 400;
-    src:  url(/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Mono_400.woff2) format('woff2');
+    src:  url(/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Mono_400.woff2) format('woff2');
 }
 
 @font-face {
     font-family: 'Roboto Mono';
     font-style: normal;
     font-weight: 500; /* Roboto Mono bold = 500 */
-    src:  url(/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Mono_500.woff2) format('woff2');
+    src:  url(/wp-content/plugins/wp-cerber/assets/fonts/roboto/Roboto-Mono_500.woff2) format('woff2');
 }
 
 @font-face {
     font-family: "cerber-icon";
-    src:  url('/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/cerber.eot');
-    src:  url('/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/cerber.eot#iefix') format('embedded-opentype'),
-    url('/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/cerber.ttf') format('truetype'),
-    url('/paresearchcenter/wp-content/plugins/wp-cerber/assets/fonts/cerber.woff') format('woff');
+    src:  url('/wp-content/plugins/wp-cerber/assets/fonts/cerber.eot');
+    src:  url('/wp-content/plugins/wp-cerber/assets/fonts/cerber.eot#iefix') format('embedded-opentype'),
+    url('/wp-content/plugins/wp-cerber/assets/fonts/cerber.ttf') format('truetype'),
+    url('/wp-content/plugins/wp-cerber/assets/fonts/cerber.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
@@ -3028,1005 +3028,1005 @@ input:checked + .crb-slider:before {
 }
 
 a[data-value="AF"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/af.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/af.png") no-repeat left;
 }
 
 a[data-value="AL"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/al.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/al.png") no-repeat left;
 }
 
 a[data-value="AX"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ax.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ax.png") no-repeat left;
 }
 
 a[data-value="DZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/dz.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/dz.png") no-repeat left;
 }
 
 a[data-value="AS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/as.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/as.png") no-repeat left;
 }
 
 a[data-value="AD"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ad.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ad.png") no-repeat left;
 }
 
 a[data-value="AO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ao.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ao.png") no-repeat left;
 }
 
 a[data-value="AI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ai.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ai.png") no-repeat left;
 }
 
 a[data-value="AQ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/aq.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/aq.png") no-repeat left;
 }
 
 a[data-value="AG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ag.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ag.png") no-repeat left;
 }
 
 a[data-value="AR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ar.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ar.png") no-repeat left;
 }
 
 a[data-value="AM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/am.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/am.png") no-repeat left;
 }
 
 a[data-value="AW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/aw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/aw.png") no-repeat left;
 }
 
 a[data-value="AU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/au.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/au.png") no-repeat left;
 }
 
 a[data-value="AT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/at.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/at.png") no-repeat left;
 }
 
 a[data-value="AZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/az.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/az.png") no-repeat left;
 }
 
 a[data-value="BS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bs.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bs.png") no-repeat left;
 }
 
 a[data-value="BH"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bh.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bh.png") no-repeat left;
 }
 
 a[data-value="BD"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bd.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bd.png") no-repeat left;
 }
 
 a[data-value="BB"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bb.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bb.png") no-repeat left;
 }
 
 a[data-value="BY"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/by.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/by.png") no-repeat left;
 }
 
 a[data-value="BE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/be.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/be.png") no-repeat left;
 }
 
 a[data-value="BZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bz.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bz.png") no-repeat left;
 }
 
 a[data-value="BJ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bj.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bj.png") no-repeat left;
 }
 
 a[data-value="BM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bm.png") no-repeat left;
 }
 
 a[data-value="BT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bt.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bt.png") no-repeat left;
 }
 
 a[data-value="BO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bo.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bo.png") no-repeat left;
 }
 
 a[data-value="BQ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bq.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bq.png") no-repeat left;
 }
 
 a[data-value="BA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ba.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ba.png") no-repeat left;
 }
 
 a[data-value="BW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bw.png") no-repeat left;
 }
 
 a[data-value="BV"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bv.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bv.png") no-repeat left;
 }
 
 a[data-value="BR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/br.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/br.png") no-repeat left;
 }
 
 a[data-value="IO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/io.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/io.png") no-repeat left;
 }
 
 a[data-value="BN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bn.png") no-repeat left;
 }
 
 a[data-value="BG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bg.png") no-repeat left;
 }
 
 a[data-value="BF"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bf.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bf.png") no-repeat left;
 }
 
 a[data-value="BI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bi.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bi.png") no-repeat left;
 }
 
 a[data-value="KH"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/kh.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/kh.png") no-repeat left;
 }
 
 a[data-value="CM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cm.png") no-repeat left;
 }
 
 a[data-value="CA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ca.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ca.png") no-repeat left;
 }
 
 a[data-value="CV"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cv.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cv.png") no-repeat left;
 }
 
 a[data-value="KY"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ky.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ky.png") no-repeat left;
 }
 
 a[data-value="CF"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cf.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cf.png") no-repeat left;
 }
 
 a[data-value="TD"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/td.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/td.png") no-repeat left;
 }
 
 a[data-value="CL"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cl.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cl.png") no-repeat left;
 }
 
 a[data-value="CN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cn.png") no-repeat left;
 }
 
 a[data-value="CX"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cx.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cx.png") no-repeat left;
 }
 
 a[data-value="CC"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cc.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cc.png") no-repeat left;
 }
 
 a[data-value="CO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/co.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/co.png") no-repeat left;
 }
 
 a[data-value="KM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/km.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/km.png") no-repeat left;
 }
 
 a[data-value="CG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cg.png") no-repeat left;
 }
 
 a[data-value="CD"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cd.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cd.png") no-repeat left;
 }
 
 a[data-value="CK"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ck.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ck.png") no-repeat left;
 }
 
 a[data-value="CR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cr.png") no-repeat left;
 }
 
 a[data-value="CI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ci.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ci.png") no-repeat left;
 }
 
 a[data-value="HR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/hr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/hr.png") no-repeat left;
 }
 
 a[data-value="CU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cu.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cu.png") no-repeat left;
 }
 
 a[data-value="CW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cw.png") no-repeat left;
 }
 
 a[data-value="CY"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cy.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cy.png") no-repeat left;
 }
 
 a[data-value="CZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/cz.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/cz.png") no-repeat left;
 }
 
 a[data-value="DK"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/dk.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/dk.png") no-repeat left;
 }
 
 a[data-value="DJ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/dj.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/dj.png") no-repeat left;
 }
 
 a[data-value="DM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/dm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/dm.png") no-repeat left;
 }
 
 a[data-value="DO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/do.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/do.png") no-repeat left;
 }
 
 a[data-value="EC"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ec.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ec.png") no-repeat left;
 }
 
 a[data-value="EG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/eg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/eg.png") no-repeat left;
 }
 
 a[data-value="SV"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sv.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sv.png") no-repeat left;
 }
 
 a[data-value="GQ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gq.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gq.png") no-repeat left;
 }
 
 a[data-value="ER"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/er.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/er.png") no-repeat left;
 }
 
 a[data-value="EE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ee.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ee.png") no-repeat left;
 }
 
 a[data-value="ET"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/et.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/et.png") no-repeat left;
 }
 
 a[data-value="EU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/eu.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/eu.png") no-repeat left;
 }
 
 a[data-value="EZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ez.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ez.png") no-repeat left;
 }
 
 a[data-value="FK"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/fk.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/fk.png") no-repeat left;
 }
 
 a[data-value="FO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/fo.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/fo.png") no-repeat left;
 }
 
 a[data-value="FJ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/fj.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/fj.png") no-repeat left;
 }
 
 a[data-value="FI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/fi.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/fi.png") no-repeat left;
 }
 
 a[data-value="FR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/fr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/fr.png") no-repeat left;
 }
 
 a[data-value="GF"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gf.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gf.png") no-repeat left;
 }
 
 a[data-value="PF"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pf.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pf.png") no-repeat left;
 }
 
 a[data-value="TF"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tf.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tf.png") no-repeat left;
 }
 
 a[data-value="GA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ga.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ga.png") no-repeat left;
 }
 
 a[data-value="GM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gm.png") no-repeat left;
 }
 
 a[data-value="GE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ge.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ge.png") no-repeat left;
 }
 
 a[data-value="DE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/de.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/de.png") no-repeat left;
 }
 
 a[data-value="GH"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gh.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gh.png") no-repeat left;
 }
 
 a[data-value="GI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gi.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gi.png") no-repeat left;
 }
 
 a[data-value="GR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gr.png") no-repeat left;
 }
 
 a[data-value="GL"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gl.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gl.png") no-repeat left;
 }
 
 a[data-value="GD"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gd.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gd.png") no-repeat left;
 }
 
 a[data-value="GP"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gp.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gp.png") no-repeat left;
 }
 
 a[data-value="GU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gu.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gu.png") no-repeat left;
 }
 
 a[data-value="GT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gt.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gt.png") no-repeat left;
 }
 
 a[data-value="GG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gg.png") no-repeat left;
 }
 
 a[data-value="GN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gn.png") no-repeat left;
 }
 
 a[data-value="GW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gw.png") no-repeat left;
 }
 
 a[data-value="GY"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gy.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gy.png") no-repeat left;
 }
 
 a[data-value="HT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ht.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ht.png") no-repeat left;
 }
 
 a[data-value="HM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/hm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/hm.png") no-repeat left;
 }
 
 a[data-value="VA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/va.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/va.png") no-repeat left;
 }
 
 a[data-value="HN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/hn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/hn.png") no-repeat left;
 }
 
 a[data-value="HK"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/hk.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/hk.png") no-repeat left;
 }
 
 a[data-value="HU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/hu.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/hu.png") no-repeat left;
 }
 
 a[data-value="IS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/is.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/is.png") no-repeat left;
 }
 
 a[data-value="IN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/in.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/in.png") no-repeat left;
 }
 
 a[data-value="ID"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/id.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/id.png") no-repeat left;
 }
 
 a[data-value="IR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ir.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ir.png") no-repeat left;
 }
 
 a[data-value="IQ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/iq.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/iq.png") no-repeat left;
 }
 
 a[data-value="IE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ie.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ie.png") no-repeat left;
 }
 
 a[data-value="IM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/im.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/im.png") no-repeat left;
 }
 
 a[data-value="IL"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/il.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/il.png") no-repeat left;
 }
 
 a[data-value="IT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/it.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/it.png") no-repeat left;
 }
 
 a[data-value="JM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/jm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/jm.png") no-repeat left;
 }
 
 a[data-value="JP"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/jp.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/jp.png") no-repeat left;
 }
 
 a[data-value="JE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/je.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/je.png") no-repeat left;
 }
 
 a[data-value="JO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/jo.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/jo.png") no-repeat left;
 }
 
 a[data-value="KZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/kz.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/kz.png") no-repeat left;
 }
 
 a[data-value="KE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ke.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ke.png") no-repeat left;
 }
 
 a[data-value="KI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ki.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ki.png") no-repeat left;
 }
 
 a[data-value="KP"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/kp.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/kp.png") no-repeat left;
 }
 
 a[data-value="KR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/kr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/kr.png") no-repeat left;
 }
 
 a[data-value="KW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/kw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/kw.png") no-repeat left;
 }
 
 a[data-value="KG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/kg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/kg.png") no-repeat left;
 }
 
 a[data-value="LA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/la.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/la.png") no-repeat left;
 }
 
 a[data-value="LV"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/lv.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/lv.png") no-repeat left;
 }
 
 a[data-value="LB"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/lb.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/lb.png") no-repeat left;
 }
 
 a[data-value="LS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ls.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ls.png") no-repeat left;
 }
 
 a[data-value="LR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/lr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/lr.png") no-repeat left;
 }
 
 a[data-value="LY"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ly.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ly.png") no-repeat left;
 }
 
 a[data-value="LI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/li.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/li.png") no-repeat left;
 }
 
 a[data-value="LT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/lt.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/lt.png") no-repeat left;
 }
 
 a[data-value="LU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/lu.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/lu.png") no-repeat left;
 }
 
 a[data-value="MO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mo.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mo.png") no-repeat left;
 }
 
 a[data-value="MK"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mk.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mk.png") no-repeat left;
 }
 
 a[data-value="MG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mg.png") no-repeat left;
 }
 
 a[data-value="MW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mw.png") no-repeat left;
 }
 
 a[data-value="MY"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/my.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/my.png") no-repeat left;
 }
 
 a[data-value="MV"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mv.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mv.png") no-repeat left;
 }
 
 a[data-value="ML"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ml.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ml.png") no-repeat left;
 }
 
 a[data-value="MT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mt.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mt.png") no-repeat left;
 }
 
 a[data-value="MH"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mh.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mh.png") no-repeat left;
 }
 
 a[data-value="MQ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mq.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mq.png") no-repeat left;
 }
 
 a[data-value="MR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mr.png") no-repeat left;
 }
 
 a[data-value="MU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mu.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mu.png") no-repeat left;
 }
 
 a[data-value="YT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/yt.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/yt.png") no-repeat left;
 }
 
 a[data-value="MX"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mx.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mx.png") no-repeat left;
 }
 
 a[data-value="FM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/fm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/fm.png") no-repeat left;
 }
 
 a[data-value="MD"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/md.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/md.png") no-repeat left;
 }
 
 a[data-value="MC"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mc.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mc.png") no-repeat left;
 }
 
 a[data-value="MN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mn.png") no-repeat left;
 }
 
 a[data-value="ME"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/me.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/me.png") no-repeat left;
 }
 
 a[data-value="MS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ms.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ms.png") no-repeat left;
 }
 
 a[data-value="MA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ma.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ma.png") no-repeat left;
 }
 
 a[data-value="MZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mz.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mz.png") no-repeat left;
 }
 
 a[data-value="MM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mm.png") no-repeat left;
 }
 
 a[data-value="NA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/na.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/na.png") no-repeat left;
 }
 
 a[data-value="NR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/nr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/nr.png") no-repeat left;
 }
 
 a[data-value="NP"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/np.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/np.png") no-repeat left;
 }
 
 a[data-value="NL"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/nl.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/nl.png") no-repeat left;
 }
 
 a[data-value="NC"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/nc.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/nc.png") no-repeat left;
 }
 
 a[data-value="NZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/nz.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/nz.png") no-repeat left;
 }
 
 a[data-value="NI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ni.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ni.png") no-repeat left;
 }
 
 a[data-value="NE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ne.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ne.png") no-repeat left;
 }
 
 a[data-value="NG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ng.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ng.png") no-repeat left;
 }
 
 a[data-value="NU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/nu.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/nu.png") no-repeat left;
 }
 
 a[data-value="NF"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/nf.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/nf.png") no-repeat left;
 }
 
 a[data-value="MP"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mp.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mp.png") no-repeat left;
 }
 
 a[data-value="NO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/no.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/no.png") no-repeat left;
 }
 
 a[data-value="OM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/om.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/om.png") no-repeat left;
 }
 
 a[data-value="PK"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pk.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pk.png") no-repeat left;
 }
 
 a[data-value="PW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pw.png") no-repeat left;
 }
 
 a[data-value="PS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ps.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ps.png") no-repeat left;
 }
 
 a[data-value="PA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pa.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pa.png") no-repeat left;
 }
 
 a[data-value="PG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pg.png") no-repeat left;
 }
 
 a[data-value="PY"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/py.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/py.png") no-repeat left;
 }
 
 a[data-value="PE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pe.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pe.png") no-repeat left;
 }
 
 a[data-value="PH"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ph.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ph.png") no-repeat left;
 }
 
 a[data-value="PN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pn.png") no-repeat left;
 }
 
 a[data-value="PL"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pl.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pl.png") no-repeat left;
 }
 
 a[data-value="PT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pt.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pt.png") no-repeat left;
 }
 
 a[data-value="PR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pr.png") no-repeat left;
 }
 
 a[data-value="QA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/qa.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/qa.png") no-repeat left;
 }
 
 a[data-value="RE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/re.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/re.png") no-repeat left;
 }
 
 a[data-value="RO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ro.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ro.png") no-repeat left;
 }
 
 a[data-value="RU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ru.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ru.png") no-repeat left;
 }
 
 a[data-value="RW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/rw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/rw.png") no-repeat left;
 }
 
 a[data-value="BL"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/bl.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/bl.png") no-repeat left;
 }
 
 a[data-value="SH"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sh.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sh.png") no-repeat left;
 }
 
 a[data-value="KN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/kn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/kn.png") no-repeat left;
 }
 
 a[data-value="LC"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/lc.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/lc.png") no-repeat left;
 }
 
 a[data-value="MF"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/mf.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/mf.png") no-repeat left;
 }
 
 a[data-value="PM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/pm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/pm.png") no-repeat left;
 }
 
 a[data-value="VC"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/vc.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/vc.png") no-repeat left;
 }
 
 a[data-value="WS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ws.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ws.png") no-repeat left;
 }
 
 a[data-value="SM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sm.png") no-repeat left;
 }
 
 a[data-value="ST"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/st.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/st.png") no-repeat left;
 }
 
 a[data-value="SA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sa.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sa.png") no-repeat left;
 }
 
 a[data-value="SN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sn.png") no-repeat left;
 }
 
 a[data-value="RS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/rs.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/rs.png") no-repeat left;
 }
 
 a[data-value="SC"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sc.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sc.png") no-repeat left;
 }
 
 a[data-value="SL"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sl.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sl.png") no-repeat left;
 }
 
 a[data-value="SG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sg.png") no-repeat left;
 }
 
 a[data-value="SX"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sx.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sx.png") no-repeat left;
 }
 
 a[data-value="SK"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sk.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sk.png") no-repeat left;
 }
 
 a[data-value="SI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/si.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/si.png") no-repeat left;
 }
 
 a[data-value="SB"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sb.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sb.png") no-repeat left;
 }
 
 a[data-value="SO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/so.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/so.png") no-repeat left;
 }
 
 a[data-value="ZA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/za.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/za.png") no-repeat left;
 }
 
 a[data-value="GS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gs.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gs.png") no-repeat left;
 }
 
 a[data-value="SS"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ss.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ss.png") no-repeat left;
 }
 
 a[data-value="ES"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/es.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/es.png") no-repeat left;
 }
 
 a[data-value="LK"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/lk.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/lk.png") no-repeat left;
 }
 
 a[data-value="SD"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sd.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sd.png") no-repeat left;
 }
 
 a[data-value="SR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sr.png") no-repeat left;
 }
 
 a[data-value="SJ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sj.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sj.png") no-repeat left;
 }
 
 a[data-value="SZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sz.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sz.png") no-repeat left;
 }
 
 a[data-value="SE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/se.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/se.png") no-repeat left;
 }
 
 a[data-value="CH"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ch.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ch.png") no-repeat left;
 }
 
 a[data-value="SY"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/sy.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/sy.png") no-repeat left;
 }
 
 a[data-value="TW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tw.png") no-repeat left;
 }
 
 a[data-value="TJ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tj.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tj.png") no-repeat left;
 }
 
 a[data-value="TZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tz.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tz.png") no-repeat left;
 }
 
 a[data-value="TH"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/th.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/th.png") no-repeat left;
 }
 
 a[data-value="TL"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tl.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tl.png") no-repeat left;
 }
 
 a[data-value="TG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tg.png") no-repeat left;
 }
 
 a[data-value="TK"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tk.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tk.png") no-repeat left;
 }
 
 a[data-value="TO"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/to.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/to.png") no-repeat left;
 }
 
 a[data-value="TT"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tt.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tt.png") no-repeat left;
 }
 
 a[data-value="TN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tn.png") no-repeat left;
 }
 
 a[data-value="TR"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tr.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tr.png") no-repeat left;
 }
 
 a[data-value="TM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tm.png") no-repeat left;
 }
 
 a[data-value="TC"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tc.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tc.png") no-repeat left;
 }
 
 a[data-value="TV"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/tv.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/tv.png") no-repeat left;
 }
 
 a[data-value="UG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ug.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ug.png") no-repeat left;
 }
 
 a[data-value="UA"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ua.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ua.png") no-repeat left;
 }
 
 a[data-value="AE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ae.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ae.png") no-repeat left;
 }
 
 a[data-value="GB"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/gb.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/gb.png") no-repeat left;
 }
 
 a[data-value="US"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/us.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/us.png") no-repeat left;
 }
 
 a[data-value="UM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/um.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/um.png") no-repeat left;
 }
 
 a[data-value="UY"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/uy.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/uy.png") no-repeat left;
 }
 
 a[data-value="UZ"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/uz.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/uz.png") no-repeat left;
 }
 
 a[data-value="VU"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/vu.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/vu.png") no-repeat left;
 }
 
 a[data-value="VE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ve.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ve.png") no-repeat left;
 }
 
 a[data-value="VN"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/vn.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/vn.png") no-repeat left;
 }
 
 a[data-value="VG"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/vg.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/vg.png") no-repeat left;
 }
 
 a[data-value="VI"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/vi.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/vi.png") no-repeat left;
 }
 
 a[data-value="WF"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/wf.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/wf.png") no-repeat left;
 }
 
 a[data-value="EH"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/eh.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/eh.png") no-repeat left;
 }
 
 a[data-value="YE"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/ye.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/ye.png") no-repeat left;
 }
 
 a[data-value="ZM"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/zm.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/zm.png") no-repeat left;
 }
 
 a[data-value="ZW"]{
-    background: url("/paresearchcenter/wp-content/plugins/wp-cerber/assets/flags/zw.png") no-repeat left;
+    background: url("/wp-content/plugins/wp-cerber/assets/flags/zw.png") no-repeat left;
 }

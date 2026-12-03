@@ -16,7 +16,7 @@
     padding: 10px;
 }
 .wpsolr-sorted {
-    background: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/move.png') no-repeat center left calc(10px);
+    background: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/move.png') no-repeat center left calc(10px);
     padding: 5px;
     padding-left: 25px;
     border: 1px solid lightgrey;
@@ -26,16 +26,16 @@
 
 .wdm-vertical-tabs a.wpsolr_tab_active {
     color: lightseagreen;
-    background: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/success.png') no-repeat 99% center;
+    background: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/success.png') no-repeat 99% center;
 }
 
 .wdm-vertical-tabs a.wpsolr_tab_inactive {
     color: lightseagreen;
-    background: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/plus.png') no-repeat 99% center;
+    background: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/plus.png') no-repeat 99% center;
 }
 
 .wdm-vertical-tabs a.wpsolr_is_not_available {
-    background: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/minus.png') no-repeat 99% center;
+    background: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/minus.png') no-repeat 99% center;
 }
 
 .wpsolr_collapser {
@@ -51,7 +51,7 @@
 }
 
 a.wpsolr-help {
-    background-image: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/help.png');
+    background-image: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/help.png');
     height: 15px;
     width: 15px;
     float: right;
@@ -94,7 +94,7 @@ a.wpsolr_premium_class.nav-tab {
 
 .numberCircle {
     border-radius: 50%;
-    behavior: url(/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/css/PIE.htc); /* remove if you don't care about IE8 */
+    behavior: url(/wp-content/plugins/wpsolr-search-engine/wpsolr/core/css/PIE.htc); /* remove if you don't care about IE8 */
 
     width: 45px;
     height: 45px;
@@ -246,7 +246,7 @@ a.wpsolr_premium_class.nav-tab {
 }
 
 .wpsolr_success {
-    background-image: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/success.png');
+    background-image: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/success.png');
     height: 22px;
     width: 22px;
 
@@ -255,7 +255,7 @@ a.wpsolr_premium_class.nav-tab {
 }
 
 .wpsolr_warning {
-    background-image: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/warning.png');
+    background-image: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/warning.png');
     height: 18px;
     width: 18px;
     background-size: 98%;
@@ -263,7 +263,7 @@ a.wpsolr_premium_class.nav-tab {
 }
 
 .img-load, .wpsolr_loading {
-    background-image: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/wpsolr-ring-alt.gif');
+    background-image: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/wpsolr-ring-alt.gif');
     background-size: 98%;
     width: 29px;
     height: 29px;

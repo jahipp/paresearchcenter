@@ -20,7 +20,7 @@
 }
 
 .wpsolr_facet_checkbox .select_opt, .wpsolr_facet_radiobox .select_opt {
-    background: url(/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/1449252372_unchecked_checkbox.png) 0 50% no-repeat;
+    background: url(/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/1449252372_unchecked_checkbox.png) 0 50% no-repeat;
     /* https://www.iconfinder
    .com/icons/175466/checkbox_unchecked_icon#size=128 */
     background-size: 14px 14px;
@@ -30,7 +30,7 @@
 }
 
 .wpsolr_facet_checkbox .select_opt.checked {
-    background-image: url(/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/1449252361_checked_checkbox.png);
+    background-image: url(/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/1449252361_checked_checkbox.png);
     /* https://www.iconfinder.com/icons
    /175220/checkbox_checked_icon#size=128 */
 }
@@ -175,7 +175,7 @@ div.select_opt {
 }
 
 .loading_sugg {
-    background: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/ajax-loader.gif') no-repeat right center !important;
+    background: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/ajax-loader.gif') no-repeat right center !important;
     background-size: 7% !important;
 
 }
@@ -206,7 +206,7 @@ div.select_opt {
 
     float: left;
     background-color: #fff !important;
-    background-image: url('/paresearchcenter/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/indexer1.png') !important;
+    background-image: url('/wp-content/plugins/wpsolr-search-engine/wpsolr/core/images/indexer1.png') !important;
 
     width: 32px !important;
     height: 32px !important;

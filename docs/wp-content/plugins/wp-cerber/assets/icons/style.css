@@ -1,9 +1,9 @@
 @font-face {
   font-family: 'crb';
   src:
-    url('/paresearchcenter/wp-content/plugins/wp-cerber/assets/icons/fonts/crb.ttf?v388dd') format('truetype'),
-    url('/paresearchcenter/wp-content/plugins/wp-cerber/assets/icons/fonts/crb.woff?v388dd') format('woff'),
-    url('/paresearchcenter/wp-content/plugins/wp-cerber/assets/icons/fonts/crb.svg?v388dd#crb') format('svg');
+    url('/wp-content/plugins/wp-cerber/assets/icons/fonts/crb.ttf?v388dd') format('truetype'),
+    url('/wp-content/plugins/wp-cerber/assets/icons/fonts/crb.woff?v388dd') format('woff'),
+    url('/wp-content/plugins/wp-cerber/assets/icons/fonts/crb.svg?v388dd#crb') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;

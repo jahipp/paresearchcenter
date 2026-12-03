@@ -276,7 +276,7 @@
 
 /* higher specificity */
 .wp-core-ui .media-modal-icon {
-	background-image: url(/paresearchcenter/wp-includes/images/uploader-icons.png);
+	background-image: url(/wp-includes/images/uploader-icons.png);
 	background-repeat: no-repeat;
 }
 
@@ -395,8 +395,8 @@
 	margin: 3px 2px 0;
 }
 
-.media-sidebar .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
-.attachment-details .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
+.media-sidebar .setting span, /* Back-compat for pre-5.3 */
+.attachment-details .setting span, /* Back-compat for pre-5.3 */
 .media-sidebar .setting .name,
 .media-sidebar .setting .value,
 .attachment-details .setting .name {
@@ -432,8 +432,8 @@
 	padding: 0;
 }
 
-.media-sidebar .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
-.attachment-details .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
+.media-sidebar .setting span, /* Back-compat for pre-5.3 */
+.attachment-details .setting span, /* Back-compat for pre-5.3 */
 .media-sidebar .setting .name,
 .media-sidebar .setting .value,
 .media-sidebar .checkbox-label-inline,
@@ -1473,7 +1473,7 @@
 }
 
 /* uploader drop-zone title */
-.uploader-window h1, /paresearchcenter/* Back-compat for pre-5.3 */
+.uploader-window h1, /* Back-compat for pre-5.3 */
 .uploader-window .uploader-editor-title,
 .wp-editor-wrap .uploader-editor .uploader-editor-title {
 	position: absolute;
@@ -1718,7 +1718,7 @@
  * Spinner
  */
 .media-frame .spinner {
-	background: url(/paresearchcenter/wp-includes/images/spinner.gif) no-repeat;
+	background: url(/wp-includes/images/spinner.gif) no-repeat;
 	background-size: 20px 20px;
 	float: right;
 	display: inline-block;
@@ -1909,7 +1909,7 @@
 	margin-right: 8px;
 }
 
-.collection-settings .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
+.collection-settings .setting span, /* Back-compat for pre-5.3 */
 .collection-settings .setting .name {
 	min-width: inherit;
 }
@@ -2013,7 +2013,7 @@
 	display: block;
 }
 
-.media-modal .imgedit-wrap div.updated, /paresearchcenter/* Back-compat for pre-5.5 */
+.media-modal .imgedit-wrap div.updated, /* Back-compat for pre-5.5 */
 .media-modal .imgedit-wrap .notice {
 	margin: 0 16px;
 }
@@ -2195,7 +2195,7 @@
 	content: "\f142" / '';
 }
 
-.image-details .custom-size label, /paresearchcenter/* Back-compat for pre-5.3 */
+.image-details .custom-size label, /* Back-compat for pre-5.3 */
 .image-details .custom-size .custom-size-setting {
 	display: block;
 	float: left;
@@ -2331,7 +2331,7 @@
 	display: none;
 }
 
-.media-embed .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
+.media-embed .setting span, /* Back-compat for pre-5.3 */
 .media-embed .setting .name,
 .media-embed .setting-group .name {
 	display: inline-block;
@@ -2345,7 +2345,7 @@
 	width: 200px; /* Back-compat for pre-5.3 */
 }
 
-.image-details .embed-media-settings .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
+.image-details .embed-media-settings .setting span, /* Back-compat for pre-5.3 */
 .image-details .embed-media-settings .setting .name {
 	float: left;
 	width: 25%;
@@ -2576,8 +2576,8 @@
 		display: inline-block;
 	}
 
-	.media-sidebar .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
-	.attachment-details .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
+	.media-sidebar .setting span, /* Back-compat for pre-5.3 */
+	.attachment-details .setting span, /* Back-compat for pre-5.3 */
 	.media-sidebar .checkbox-label-inline {
 		float: none;
 	}
@@ -2680,7 +2680,7 @@
 		margin: 20px;
 	}
 
-	.image-details .embed-media-settings .setting span, /paresearchcenter/* Back-compat for pre-5.3 */
+	.image-details .embed-media-settings .setting span, /* Back-compat for pre-5.3 */
 	.image-details .embed-media-settings .setting .name {
 		float: none;
 		text-align: left;
@@ -2918,12 +2918,12 @@
   (min-resolution: 120dpi) {
 
 	.wp-core-ui .media-modal-icon {
-		background-image: url(/paresearchcenter/wp-includes/images/uploader-icons-2x.png);
+		background-image: url(/wp-includes/images/uploader-icons-2x.png);
 		background-size: 134px 15px;
 	}
 
 	.media-frame .spinner {
-		background-image: url(/paresearchcenter/wp-includes/images/spinner-2x.gif);
+		background-image: url(/wp-includes/images/spinner-2x.gif);
 	}
 }
 
