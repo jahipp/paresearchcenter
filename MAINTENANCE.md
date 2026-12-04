@@ -34,6 +34,31 @@ For a **custom domain** at the site root, also use `--site-base ""`.
 
 If Pages fails with a Jekyll or Node.js build error, confirm the source is **Deploy from a branch** (not GitHub Actions) and that `docs/.nojekyll` exists on `main`. Disable any auto-added Jekyll workflow under **Actions**.
 
+## Switching custom domain ↔ default GitHub Pages URL
+
+Toggling the custom domain in **Settings → Pages** is not enough. Rebuild `docs/` with the matching `--site-base`, or CSS and links break.
+
+| Mode | Build | `docs/CNAME` | Pages setting |
+|---|---|---|---|
+| `paresearchcenter.org` | `python src/refactor.py build --site-base ""` | one line: `paresearchcenter.org` | Custom domain set |
+| `https://<user>.github.io/paresearchcenter/` | `python src/refactor.py build --site-base /paresearchcenter` | delete `docs/CNAME` | Custom domain cleared |
+
+You can rebuild **directly** in the Pages-hosting repository (any branch that includes `src/` / `scripts/`). A fork is optional.
+
+```powershell
+pip install -r requirements.txt
+python src/refactor.py build --site-base /paresearchcenter   # or "" for custom domain
+python scripts/cleanup_dist.py
+python scripts/patch_search_page.py
+python scripts/rebuild_search_index.py
+python scripts/install_site_search_js.py
+python scripts/build_archive_pages.py
+```
+
+Copy `dist/` → `docs/` on `main` (include or remove `CNAME` to match the mode above), commit, and push. Wait for Pages to redeploy, then hard-refresh.
+
+See also the summary table in [README.md](README.md#custom-domain-vs-github-pages-url).
+
 ## Yearly task (start of each year)
 
 The footer copyright year is set at **build time** (see `src/partials/footer.html`). Rebuild once at the beginning of each year so pages show the current year (for example, `©2018–2027`).

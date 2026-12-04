@@ -27,3 +27,36 @@ Search uses a **client-side index** built from the static HTML pages. It replace
 Site updates are built on branch **`refactor/cleaningup-code`** (source export, build scripts, and maintenance tools). That branch publishes static files into **`docs/`** on **`main`**.
 
 Build steps: render HTML from templates, remove unused plugins and MonsterInsights tracking, install client-side search, then copy **`dist/`** → **`docs/`**.
+
+## Custom domain vs GitHub Pages URL
+
+Asset and link paths depend on how the site is served. Rebuild whenever you switch:
+
+| Serving as | Public URL | Build flag | `docs/CNAME` |
+|---|---|---|---|
+| Custom domain (site root) | `https://paresearchcenter.org/` | `--site-base ""` | `paresearchcenter.org` |
+| Default GitHub Pages project URL | `https://<user>.github.io/paresearchcenter/` | `--site-base /paresearchcenter` | remove file (and clear custom domain in Pages settings) |
+
+**Rebuild can be done directly** in the repository that hosts GitHub Pages (on a branch that has `src/` and `scripts/`). You do **not** need the fork workflow for a path-base switch.
+
+```powershell
+pip install -r requirements.txt
+
+# Custom domain at site root:
+python src/refactor.py build --site-base ""
+Set-Content -Path dist/CNAME -Value "paresearchcenter.org" -NoNewline
+
+# Or default GitHub Pages project URL:
+# python src/refactor.py build --site-base /paresearchcenter
+# Remove-Item -ErrorAction SilentlyContinue dist/CNAME
+
+python scripts/cleanup_dist.py
+python scripts/patch_search_page.py
+python scripts/rebuild_search_index.py
+python scripts/install_site_search_js.py
+python scripts/build_archive_pages.py
+```
+
+Then replace `docs/` with the rebuilt `dist/` on `main`, commit, and push to the Pages remote. After 1–3 minutes, hard-refresh the live URL and confirm CSS loads.
+
+Changing only the custom domain in **Settings → Pages** (without rebuilding) will break styles and links.
